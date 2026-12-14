@@ -12,7 +12,7 @@ Type a business idea and a neighborhood. Detroit Business Scout finds the local 
 ![Made in Detroit](https://img.shields.io/badge/Made%20in-Detroit-1d2433)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
 
-**[👉 See a sample brief: Barbershop in Corktown](https://huganc2-code.github.io/detroit-business-scout/examples/barbershop-in-corktown.html)**
+**[👉 See a sample brief: Barbershop in Corktown](https://jhugan-ai.github.io/detroit-business-scout/examples/barbershop-in-corktown.html)**
 
 </div>
 
@@ -48,7 +48,7 @@ Claude only uses business and permit names found in the research. If something i
 **1. Get the code and install it**
 
 ```bash
-git clone https://github.com/huganc2-code/detroit-business-scout.git
+git clone https://github.com/jhugan-ai/detroit-business-scout.git
 cd detroit-business-scout
 pip install -r requirements.txt
 ```
@@ -101,4 +101,4 @@ Released under the [MIT License](LICENSE). You're free to use, change, and share
 
 Built by **Jeffrey Hugan** at the Claude Community × Tavily Build Day in Detroit, December 2026.
 
-Questions, ideas, or want to help? [Open an issue](https://github.com/huganc2-code/detroit-business-scout/issues).
+Questions, ideas, or want to help? [Open an issue](https://github.com/jhugan-ai/detroit-business-scout/issues).
