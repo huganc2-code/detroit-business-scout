@@ -10,6 +10,7 @@ Type a business idea and a neighborhood. Detroit Business Scout finds the local 
 ![Claude](https://img.shields.io/badge/Written%20by-Claude-D97757)
 ![Tavily](https://img.shields.io/badge/Research%20by-Tavily-2f6f4f)
 ![Made in Detroit](https://img.shields.io/badge/Made%20in-Detroit-1d2433)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow)
 
 **[👉 See a sample brief: Barbershop in Corktown](https://huganc2-code.github.io/detroit-business-scout/examples/barbershop-in-corktown.html)**
 
@@ -86,10 +87,15 @@ Open the `.html` file it creates to see your brief.
 | `detroit_business_scout.py` | The whole app, in one file |
 | `requirements.txt` | The two Python packages it needs |
 | `examples/` | Sample briefs |
+| `LICENSE` | MIT License: free to use, change, and share |
 
 ## ⚠️ Good to know
 
 Detroit Business Scout is a research starting point, not legal advice. Permit rules change, so always confirm requirements with the [City of Detroit](https://detroitmi.gov) and [Michigan LARA](https://www.michigan.gov/lara) before you open.
+
+## 📄 License
+
+Released under the [MIT License](LICENSE). You're free to use, change, and share it, as long as the copyright notice stays with it.
 
 ## 👋 About
 
