@@ -1,0 +1,15 @@
+# API keys - never commit these
+.env
+
+# Python clutter
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Briefs the script makes when you run it (keep good ones in examples/)
+brief-*.md
+brief-*.html
+
+# Mac clutter
+.DS_Store
